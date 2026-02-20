@@ -1,0 +1,38 @@
+modLoader = "javafml"
+loaderVersion = "[2,)"
+#issueTrackerURL = ""
+license = "MIT"
+
+[[mods]]
+modId = "snow_bricks"
+version = "${version}"
+displayName = "guita's Snow Bricks"
+authors = "macuguita"
+description = '''
+Snow brick mod
+'''
+#logoFile = ""
+
+[[dependencies.snow_bricks]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.snow_bricks]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.snow_bricks]]
+modId = "macu_lib"
+type = "required"
+versionRange = "[2.0.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[mixins]]
+config = "snow_bricks.mixins.json"

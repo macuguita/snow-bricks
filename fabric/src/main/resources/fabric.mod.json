@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "snow_bricks",
+  "version": "${version}",
+  "name": "guita's Snow Bricks",
+  "description": "Snow brick mod",
+  "authors": [
+    "macuguita"
+  ],
+  "contact": {
+    "homepage": "https://macuguita.com"
+  },
+  "license": "MIT",
+  "icon": "assets/snow_bricks/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.macuguita.fabric.SnowBricksFabric"
+    ],
+    "client": [
+      "com.macuguita.fabric.client.SnowBricksFabricClient"
+    ],
+    "fabric-datagen": [
+      "com.macuguita.fabric.datagen.SnowBricksDatagen"
+    ]
+  },
+  "mixins": [
+    "snow_bricks.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "macu_lib": "*"
+  }
+}
